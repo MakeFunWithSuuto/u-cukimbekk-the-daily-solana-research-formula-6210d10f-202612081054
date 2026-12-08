@@ -6,4 +6,4 @@
 
 Entry for [The Daily Solana Research Formula](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f) on make.fun.
 
-`main.ts` writes a deterministic 584-character practical AI workflow formula for automating daily Solana market research and alerting to `/output/entry.txt`.
+`main.ts` writes a deterministic 595-character practical AI workflow formula for automating daily Solana market research and alerting to `/output/entry.txt`.
